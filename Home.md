@@ -4,3 +4,13 @@ This week, my goal was to get the repository to a place where the kernel can at 
 
 ## 09.17.2021
 This week, my main goal was to test the feasibility of the kernel I was building. After being unable to make clover boot with the kernel I was working on, I ultimately had to a different kernel tree. I was able to successfully build for clover using this tree, and the working ROM can be found here (https://www.androidfilehost.com/?fid=7161016148664808878). That being said, since this build is now in a relatively stable state, I will be switching the device I'm working on to the Samsung Galaxy S5, or klte. While this device is currently in a booting state, there are some bugs present which prevent this build from being completely stable. Over the next week, I hope to make progress on the functionality of the hardware keys. As of right now, they are functional but do not light up, which is what I hope to fix. The major hurdle this week was changing my project, as it took a bit of time to run the test compilations to test the feasibility of the clover kernel and port the klte tree into the class GitHub.
+
+## 09.24.2021
+Medical absence.
+
+## 10.1.2021
+Medical absence.
+
+##10.8.2021
+Merged the source code for Havoc 4.9 and completed a build with the updated ROM source. Additionally, I tried to modify some of the configuration files to potentially get the hardware keys working better. As of yet though, the hardware keys are still not fully functional. I have also spent a great amount of time trying to test the newly updated ROM to see if there are any bugs other than the hardware keys that needs to be worked out.
+
