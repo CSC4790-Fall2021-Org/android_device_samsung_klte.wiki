@@ -11,6 +11,6 @@ Medical absence.
 ## 10.1.2021
 Medical absence.
 
-##10.8.2021
-Merged the source code for Havoc 4.9 and completed a build with the updated ROM source. Additionally, I tried to modify some of the configuration files to potentially get the hardware keys working better. As of yet though, the hardware keys are still not fully functional. I have also spent a great amount of time trying to test the newly updated ROM to see if there are any bugs other than the hardware keys that needs to be worked out.
+## 10.8.2021
+Merged the source code for Havoc 4.9 and completed a build with the updated ROM source. Additionally, I tried to modify some of the configuration files to potentially get the hardware keys working better. As of yet though, the hardware keys are still not fully functional. I have also spent a great amount of time trying to test the newly updated ROM to see if there are any bugs other than the hardware keys that need to be worked out.
 
