@@ -17,3 +17,5 @@ Merged the source code for Havoc 4.9 and completed a build with the updated ROM 
 ## 10.15.2021
 Tested to see if softkey functionality could be added through Magisk modifications. Magisk is a root access tool for Android that allows modifications to be installed, so the build needed to be first tested to ensure Magisk compatibility, then various modifications were tested to see if any progress could be made on softkey backlights. Additionally, extensive testing on compatible GApps, or Google Apps, packages was done to find a package that was completely compatible with the build. 
 
+## 10.22.2021
+Partially solved the issue of the backlights not illuminating. While I can now control if they light up, I am not yet able to enable the lights while also having softkeys as an option. Next week, I hope to build for all the global variants of the Galaxy S5, as well as to look into potential solutions for implementing hardware key control into the Settings app.
