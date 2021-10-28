@@ -19,3 +19,6 @@ Tested to see if softkey functionality could be added through Magisk modificatio
 
 ## 10.22.2021
 Partially solved the issue of the backlights not illuminating. While I can now control if they light up, I am not yet able to enable the lights while also having softkeys as an option. Next week, I hope to build for all the global variants of the Galaxy S5, as well as to look into potential solutions for implementing hardware key control into the Settings app.
+
+## 10.29.2021
+Spent most of my time this week merging the source code for Havoc 4.10 and ensuring the new build was stable. Additionally, I began trying to create builds that include hardware key settings in the Settings app. As of yet, the first two builds were unsuccessful, but hopefully progress can be made in future builds. 
