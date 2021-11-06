@@ -22,3 +22,6 @@ Partially solved the issue of the backlights not illuminating. While I can now c
 
 ## 10.29.2021
 Spent most of my time this week merging the source code for Havoc 4.10 and ensuring the new build was stable. Additionally, I began trying to create builds that include hardware key settings in the Settings app. As of yet, the first two builds were unsuccessful, but hopefully progress can be made in future builds. 
+
+# 11.5.2021
+This week I continued my work on the hardware keys. I compiled a build that attempted to add button customizations into the Configuration Center instead of the general settings app. This, unfortunately, didn't work, so I reached out to another developer for the S5 to see if they have any suggestions as to how to implement the hardware key settings successfully. Next sprint I hope to make some more progress on the hardware keys, as Havoc 4.10 looks to be the last feature build for Android 11, so this can be the final version once I get it to a stable point.
