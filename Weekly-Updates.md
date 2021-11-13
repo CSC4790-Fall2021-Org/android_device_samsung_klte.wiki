@@ -23,5 +23,8 @@ Partially solved the issue of the backlights not illuminating. While I can now c
 ## 10.29.2021
 Spent most of my time this week merging the source code for Havoc 4.10 and ensuring the new build was stable. Additionally, I began trying to create builds that include hardware key settings in the Settings app. As of yet, the first two builds were unsuccessful, but hopefully progress can be made in future builds. 
 
-# 11.5.2021
+## 11.5.2021
 This week I continued my work on the hardware keys. I compiled a build that attempted to add button customizations into the Configuration Center instead of the general settings app. This, unfortunately, didn't work, so I reached out to another developer for the S5 to see if they have any suggestions as to how to implement the hardware key settings successfully. Next sprint I hope to make some more progress on the hardware keys, as Havoc 4.10 looks to be the last feature build for Android 11, so this can be the final version once I get it to a stable point.
+
+## 11.12.2021
+This week I spent a great deal of time working on the config files that determine the characteristics of the hardware keys. I was able to enable the softkeys, but the functionality is not yet perfect. Additionally, the lights of the hardware keys still stay enabled when the softkeys are enabled. I hope to further look into the config settings to hopefully find a configuration where both features work well. I also completed builds for all the other variants of klte so this ROM can be used on all Galaxy S5s. Finally, I was able to natively integrate GApps into the ROM. Although the GApps package worked well, it did cause the keyboard apk to be deleted, which will need to be dealt with in future builds. Ultimately, the main things hindering progress at this point is a lack of documentation on the config options, but other than that I believe the bugs I'm currently experiencing will be able to be solved.
